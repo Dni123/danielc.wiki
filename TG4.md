@@ -1,0 +1,1 @@
+imagem do diagrama de sequência inicial do caso de uso mais importante do sistema <img width="655" alt="image" src="https://github.com/Dni123/danielc/assets/144183310/bb61b32f-9f64-43b0-8424-6490f3480a28">
